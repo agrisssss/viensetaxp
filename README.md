@@ -1,0 +1,2 @@
+# viensetaxp
+Viensētas XP aprēķins
